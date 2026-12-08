@@ -1,0 +1,623 @@
+[
+ {
+  "kana": "う",
+  "start": 291,
+  "end": 2707,
+  "netReducedOut": 2,
+  "netReducedIn": 2418,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "い",
+  "start": 524,
+  "end": 2118,
+  "netReducedOut": 91,
+  "netReducedIn": 1685,
+  "mover": "WIN",
+  "ms": 2
+ },
+ {
+  "kana": "く",
+  "start": 306,
+  "end": 1712,
+  "netReducedOut": 37,
+  "netReducedIn": 1443,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "つ",
+  "start": 205,
+  "end": 980,
+  "netReducedOut": 23,
+  "netReducedIn": 798,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "り",
+  "start": 325,
+  "end": 706,
+  "netReducedOut": 87,
+  "netReducedIn": 468,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "る",
+  "start": 35,
+  "end": 393,
+  "netReducedOut": 1,
+  "netReducedIn": 359,
+  "mover": "LOSE",
+  "ms": 0
+ },
+ {
+  "kana": "や",
+  "start": 162,
+  "end": 399,
+  "netReducedOut": 50,
+  "netReducedIn": 287,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "き",
+  "start": 657,
+  "end": 848,
+  "netReducedOut": 310,
+  "netReducedIn": 501,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "と",
+  "start": 394,
+  "end": 582,
+  "netReducedOut": 159,
+  "netReducedIn": 347,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぐ",
+  "start": 90,
+  "end": 198,
+  "netReducedOut": 33,
+  "netReducedIn": 141,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "む",
+  "start": 134,
+  "end": 239,
+  "netReducedOut": 68,
+  "netReducedIn": 173,
+  "mover": "WIN",
+  "ms": 1
+ },
+ {
+  "kana": "ず",
+  "start": 25,
+  "end": 120,
+  "netReducedOut": 10,
+  "netReducedIn": 105,
+  "mover": "LOSE",
+  "ms": 0
+ },
+ {
+  "kana": "よ",
+  "start": 237,
+  "end": 312,
+  "netReducedOut": 110,
+  "netReducedIn": 185,
+  "mover": "LOSE",
+  "ms": 0
+ },
+ {
+  "kana": "ぷ",
+  "start": 73,
+  "end": 134,
+  "netReducedOut": 39,
+  "netReducedIn": 100,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ど",
+  "start": 222,
+  "end": 280,
+  "netReducedOut": 130,
+  "netReducedIn": 188,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ら",
+  "start": 148,
+  "end": 205,
+  "netReducedOut": 67,
+  "netReducedIn": 124,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぎ",
+  "start": 143,
+  "end": 183,
+  "netReducedOut": 69,
+  "netReducedIn": 109,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ろ",
+  "start": 139,
+  "end": 168,
+  "netReducedOut": 77,
+  "netReducedIn": 106,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "び",
+  "start": 108,
+  "end": 122,
+  "netReducedOut": 60,
+  "netReducedIn": 74,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ゆ",
+  "start": 177,
+  "end": 182,
+  "netReducedOut": 90,
+  "netReducedIn": 95,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぢ",
+  "start": 0,
+  "end": 1,
+  "netReducedOut": 0,
+  "netReducedIn": 1,
+  "mover": "LOSE",
+  "ms": 0
+ },
+ {
+  "kana": "ご",
+  "start": 127,
+  "end": 123,
+  "netReducedOut": 77,
+  "netReducedIn": 73,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ゔ",
+  "start": 4,
+  "end": 0,
+  "netReducedOut": 4,
+  "netReducedIn": 0,
+  "mover": "LOSE",
+  "ms": 0
+ },
+ {
+  "kana": "の",
+  "start": 130,
+  "end": 118,
+  "netReducedOut": 81,
+  "netReducedIn": 69,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぴ",
+  "start": 39,
+  "end": 25,
+  "netReducedOut": 34,
+  "netReducedIn": 20,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぬ",
+  "start": 27,
+  "end": 12,
+  "netReducedOut": 21,
+  "netReducedIn": 6,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "み",
+  "start": 313,
+  "end": 294,
+  "netReducedOut": 148,
+  "netReducedIn": 129,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぺ",
+  "start": 27,
+  "end": 6,
+  "netReducedOut": 25,
+  "netReducedIn": 4,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ざ",
+  "start": 78,
+  "end": 56,
+  "netReducedOut": 60,
+  "netReducedIn": 38,
+  "mover": "WIN",
+  "ms": 4
+ },
+ {
+  "kana": "ぽ",
+  "start": 44,
+  "end": 20,
+  "netReducedOut": 37,
+  "netReducedIn": 13,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "れ",
+  "start": 157,
+  "end": 133,
+  "netReducedOut": 92,
+  "netReducedIn": 68,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "め",
+  "start": 171,
+  "end": 143,
+  "netReducedOut": 93,
+  "netReducedIn": 65,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ば",
+  "start": 180,
+  "end": 149,
+  "netReducedOut": 106,
+  "netReducedIn": 75,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ち",
+  "start": 439,
+  "end": 406,
+  "netReducedOut": 249,
+  "netReducedIn": 216,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "わ",
+  "start": 139,
+  "end": 106,
+  "netReducedOut": 79,
+  "netReducedIn": 46,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "す",
+  "start": 376,
+  "end": 335,
+  "netReducedOut": 200,
+  "netReducedIn": 159,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ね",
+  "start": 130,
+  "end": 89,
+  "netReducedOut": 89,
+  "netReducedIn": 48,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぞ",
+  "start": 53,
+  "end": 5,
+  "netReducedOut": 53,
+  "netReducedIn": 5,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぱ",
+  "start": 111,
+  "end": 47,
+  "netReducedOut": 82,
+  "netReducedIn": 18,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "べ",
+  "start": 91,
+  "end": 25,
+  "netReducedOut": 71,
+  "netReducedIn": 5,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぶ",
+  "start": 205,
+  "end": 133,
+  "netReducedOut": 131,
+  "netReducedIn": 59,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぜ",
+  "start": 108,
+  "end": 25,
+  "netReducedOut": 99,
+  "netReducedIn": 16,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "で",
+  "start": 149,
+  "end": 56,
+  "netReducedOut": 119,
+  "netReducedIn": 26,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "げ",
+  "start": 180,
+  "end": 85,
+  "netReducedOut": 142,
+  "netReducedIn": 47,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "え",
+  "start": 277,
+  "end": 180,
+  "netReducedOut": 179,
+  "netReducedIn": 82,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ぼ",
+  "start": 152,
+  "end": 46,
+  "netReducedOut": 125,
+  "netReducedIn": 19,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "け",
+  "start": 286,
+  "end": 174,
+  "netReducedOut": 194,
+  "netReducedIn": 82,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "た",
+  "start": 386,
+  "end": 265,
+  "netReducedOut": 226,
+  "netReducedIn": 105,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "が",
+  "start": 189,
+  "end": 65,
+  "netReducedOut": 148,
+  "netReducedIn": 24,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "へ",
+  "start": 129,
+  "end": 0,
+  "netReducedOut": 129,
+  "netReducedIn": 0,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "だ",
+  "start": 227,
+  "end": 89,
+  "netReducedOut": 186,
+  "netReducedIn": 48,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "な",
+  "start": 267,
+  "end": 121,
+  "netReducedOut": 189,
+  "netReducedIn": 43,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ま",
+  "start": 335,
+  "end": 174,
+  "netReducedOut": 211,
+  "netReducedIn": 50,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "も",
+  "start": 204,
+  "end": 33,
+  "netReducedOut": 180,
+  "netReducedIn": 9,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "そ",
+  "start": 265,
+  "end": 48,
+  "netReducedOut": 231,
+  "netReducedIn": 14,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "て",
+  "start": 334,
+  "end": 114,
+  "netReducedOut": 266,
+  "netReducedIn": 46,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "に",
+  "start": 269,
+  "end": 42,
+  "netReducedOut": 235,
+  "netReducedIn": 8,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ほ",
+  "start": 291,
+  "end": 17,
+  "netReducedOut": 278,
+  "netReducedIn": 4,
+  "mover": "WIN",
+  "ms": 1
+ },
+ {
+  "kana": "ひ",
+  "start": 388,
+  "end": 64,
+  "netReducedOut": 338,
+  "netReducedIn": 14,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "さ",
+  "start": 471,
+  "end": 120,
+  "netReducedOut": 374,
+  "netReducedIn": 23,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "じ",
+  "start": 653,
+  "end": 264,
+  "netReducedOut": 499,
+  "netReducedIn": 110,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "あ",
+  "start": 541,
+  "end": 145,
+  "netReducedOut": 417,
+  "netReducedIn": 21,
+  "mover": "WIN",
+  "ms": 1
+ },
+ {
+  "kana": "せ",
+  "start": 457,
+  "end": 58,
+  "netReducedOut": 411,
+  "netReducedIn": 12,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "ふ",
+  "start": 540,
+  "end": 95,
+  "netReducedOut": 456,
+  "netReducedIn": 11,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "は",
+  "start": 505,
+  "end": 44,
+  "netReducedOut": 462,
+  "netReducedIn": 1,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "お",
+  "start": 519,
+  "end": 53,
+  "netReducedOut": 474,
+  "netReducedIn": 8,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "か",
+  "start": 920,
+  "end": 370,
+  "netReducedOut": 636,
+  "netReducedIn": 86,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "こ",
+  "start": 724,
+  "end": 147,
+  "netReducedOut": 599,
+  "netReducedIn": 22,
+  "mover": "WIN",
+  "ms": 0
+ },
+ {
+  "kana": "し",
+  "start": 1261,
+  "end": 555,
+  "netReducedOut": 883,
+  "netReducedIn": 177,
+  "mover": "WIN",
+  "ms": 0
+ }
+]

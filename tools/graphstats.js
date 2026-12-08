@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import { N, buildGraph, reduce, prune, kanaOf } from '../src/shiritori.js';
+import { ordered } from '../src/words.js';
+const all = ordered(JSON.parse(fs.readFileSync('data/words.json', 'utf8')));
+const n = Number(process.argv[2] || 1600);
+const { C } = buildGraph(all.slice(0, n), ['しりとり']);
+const R = reduce(C), P = prune(R);
+const sum = (A) => A.reduce((a, b) => a + b, 0);
+const nz = (A) => A.filter((x) => x > 0).length;
+console.log({ n, words: sum(C), edgesRaw: nz(C), reducedWords: sum(R), edgeTypesReduced: nz(R), prunedWords: sum(P.C), edgeTypesPruned: nz(P.C) });
+P.levels.forEach((l, i) => console.log(`level ${i}: sinks ${l.sinks.map(kanaOf).join('')}  hot ${l.hot.map(kanaOf).join('')}`));
+const deg = new Array(N).fill(0); for (let u = 0; u < N; u++) for (let v = 0; v < N; v++) deg[u] += P.C[u * N + v];
+console.log('active vertices', deg.filter((d) => d > 0).length);
